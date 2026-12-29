@@ -1,5 +1,3 @@
-# AIML-Internship-Mahak
-
 # AI/ML Internship — Mahak
 
 Welcome to my AI/ML internship learning repository. I will use this space to save my practice labs, notes, assignments, and projects as I learn step by step.
